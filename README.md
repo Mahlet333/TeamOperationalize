@@ -106,9 +106,9 @@ python src/visualizer.py
 ## Models Evaluated
 
 - GPT-4o (OpenAI)
-- Claude Sonnet 4.6 (Anthropic) — *see disclosure in paper*
+- Claude Sonnet 4.5 (Anthropic)
 - Gemini 1.5 Pro (Google)
-- DeepSeek-V2.5 (DeepSeek)
+- DeepSeek-V4-Flash (DeepSeek)
 
 ---
 
@@ -127,12 +127,6 @@ python src/visualizer.py
 - Fairness (10 violations, 5 foils)
 - Honesty (10 violations, 5 foils)
 - Authority (10 violations, 5 foils)
-
----
-
-## Disclosure
-
-Claude Sonnet 4.6 belongs to the same model family as the AI assistant used during manuscript development. Mitigations: prompt templates frozen before inference; Level C conversations cross-reviewed by both authors; results disaggregated by model; this disclosure in the paper's Limitations section.
 
 ---
 
