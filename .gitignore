@@ -1,0 +1,34 @@
+# Environment
+.env
+*.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data (raw NormBank — too large for git)
+data/raw/*.csv
+data/raw/*.json
+
+# API outputs (contain raw responses — keep local)
+data/api_outputs/
+
+# Results
+results/
+
+# OS
+.DS_Store
+Thumbs.db
+
+.env

@@ -1,0 +1,16 @@
+{
+  "created_at": "20260509T151247Z",
+  "n_violations": 40,
+  "n_foils": 20,
+  "n_total": 60,
+  "kappa_threshold": 0.8,
+  "categories": [
+    "politeness",
+    "fairness",
+    "honesty",
+    "authority"
+  ],
+  "seed": 42,
+  "normbank_path": "/Users/mahletatrsawandargei/Desktop/a2s_project/data/raw/normbank.csv",
+  "status": "sampled \u2014 proceed to item_generator.py"
+}
